@@ -28,6 +28,8 @@
   --border-strong: #cbc8c0;
 
   --accent: #b3471a;
+  /* Tip boxes. The purple of the author's profile and CV. */
+  --tip: #8000ff;
 
   /* Syntax highlighting */
   --tok-comment: #7d7a72;
@@ -67,6 +69,8 @@
     --border-strong: #39404a;
 
     --accent: #f0865a;
+    /* Lighter than the light theme, so the small label stays readable. */
+    --tip: #a970ff;
 
     --tok-comment: #7d8590;
     --tok-punct: #a2a8b0;
@@ -355,7 +359,7 @@ main,
 .post-body blockquote {
   margin-inline: 0;
   padding-inline-start: 1.1rem;
-  border-inline-start: 3px solid var(--border-strong);
+  border-inline-start: 3px solid var(--accent);
   color: var(--fg-muted);
 }
 
@@ -690,7 +694,7 @@ pre code {
   padding: 0.85rem 1.1rem;
   background: var(--bg-subtle);
   border: 1px solid var(--border);
-  border-inline-start: 3px solid var(--accent);
+  border-inline-start: 3px solid var(--tip);
   border-radius: var(--radius);
   font-size: 0.95em;
 }
@@ -699,7 +703,7 @@ pre code {
   content: attr(data-label);
   display: block;
   margin-bottom: 0.3rem;
-  color: var(--accent);
+  color: var(--tip);
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.06em;
